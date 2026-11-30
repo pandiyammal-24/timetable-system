@@ -1,5 +1,21 @@
-# Logs
-logs
+
+# =================================
+# 1. Dependencies
+# =================================
+node_modules/
+
+# =================================
+# 2. Build files
+# =================================
+dist/
+dist-ssr/
+build/
+coverage/
+
+# =================================
+# 3. Logs
+# =================================
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -7,18 +23,45 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# =================================
+# 4. Environment variables
+# =================================
+.env
+.env.*
+!.env.example
 
-# Editor directories and files
+# =================================
+# 5. Firebase local files
+# =================================
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Firebase Admin private credentials
+serviceAccountKey.json
+service-account.json
+*-service-account*.json
+
+# =================================
+# 6. Editor and OS files
+# =================================
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+*.swp
+*.swo
+
+# =================================
+# 7. Temporary files
+# =================================
+*.tmp
+*.temp
+*.bak
+
+# =================================
+# 8. Deployment / local files
+# =================================
+*.local
